@@ -38,8 +38,8 @@ if all but one player are knockout, that player is the winner
         } else if(!knockOutP1&&knockOutP2&&knockOutP3&&knockOutP4){
             winGame(player1);
         }
-    }
-    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3){
+    }`
+`    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3){
         if(knockOutP1&&knockOutP2&&!knockOutP3){
             winGame(player3);
         } else if(knockOutP1&&!knockOutP2&&knockOutP3){
@@ -47,8 +47,8 @@ if all but one player are knockout, that player is the winner
         } else if(!knockOutP1&&knockOutP2&&knockOutP3){
             winGame(player1);
         }
-    }
-    private void chooseWinner(boolean knockOutP1, boolean knockOutP2){
+    }`
+`    private void chooseWinner(boolean knockOutP1, boolean knockOutP2){
         if(knockOutP1&&!knockOutP2){
             winGame(player2);
         } else if(!knockOutP1&&knockOutP2){
