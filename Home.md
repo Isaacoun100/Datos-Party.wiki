@@ -1,5 +1,7 @@
 Welcome to the Datos-Party wiki!
 
+Here you can find an assortment of information regarding the project, its development and the lessons we learned while developing it.
+
 you can find useful links bellow:
 
 * [Algorithm Description](https://github.com/Isaacoun100/Datos-Party/wiki/Algorithm-Description)
