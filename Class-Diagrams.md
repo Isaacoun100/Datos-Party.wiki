@@ -1,4 +1,4 @@
-Bellow you can see the initial class diagram we used in order to plan the project structure
+# Bellow you can see the initial class diagram we used in order to plan the project structure
 
 ![DatosParty](https://user-images.githubusercontent.com/36778393/84338100-71075880-ab58-11ea-9f64-bb8e2a362e23.png))
 
