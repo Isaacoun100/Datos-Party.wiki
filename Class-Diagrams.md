@@ -8,6 +8,10 @@
 * States were our solution to having different images
 ![States](https://user-images.githubusercontent.com/36778393/84338644-d3148d80-ab59-11ea-9040-928526cfe4ab.png)
 
+*These are the classes used in order to render assets, for both animations and fonts
+![Animation](https://user-images.githubusercontent.com/36778393/84339080-ea07af80-ab5a-11ea-8fe6-7de801dbedc5.png)
+
+
 
 
 
