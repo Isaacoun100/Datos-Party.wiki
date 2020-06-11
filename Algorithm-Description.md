@@ -28,7 +28,6 @@ it takes a coordinate list, of fixed coordinates defined in a separate class, th
 I also developed an algorithm that picks who is left standing in the "faulty paint ball" mini game, its a 4 player switch that uses overload, depending on how many players are playing the game.
 
 if all but one player are knockout, that player is the winner
-
 `    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3, boolean knockOutP4){
         if(knockOutP1&&knockOutP2&&knockOutP3&&!knockOutP4){
             winGame(player4);
