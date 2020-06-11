@@ -2,10 +2,10 @@
 
 ![DatosParty](https://user-images.githubusercontent.com/36778393/84338100-71075880-ab58-11ea-9f64-bb8e2a362e23.png)
 
-A lot of the classes were actually created in the same way, such is the case of boxes, which all share a parent class.
+* A lot of the classes were actually created in the same way, such is the case of boxes, which all share a parent class.
 ![BoxUMLDiagram](https://user-images.githubusercontent.com/36778393/84338379-17535e00-ab59-11ea-9621-adc14066c1de.png)
 
-States were our solution to having different images
+* States were our solution to having different images
 ![States](https://user-images.githubusercontent.com/36778393/84338644-d3148d80-ab59-11ea-9040-928526cfe4ab.png)
 
 
