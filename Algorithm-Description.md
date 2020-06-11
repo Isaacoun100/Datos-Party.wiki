@@ -1,6 +1,9 @@
 ## @JoeA42
 
 I developed an algorithm that builds a randomized board, between all available colors, originally the colors were truly random, but then we changed yellow boxes to be rarer, like described in the project instruction,
+
+> 
+
 `    private void buildPath(SinglyList<SinglyList<Integer>> coordinateList, LinkedList<Box> phase, boolean yellowRoad) {
         SinglyNode<SinglyList<Integer>> current = coordinateList.getHead();
         int firstYellow = Dice.roll(3, 6);
@@ -28,6 +31,9 @@ it takes a coordinate list, of fixed coordinates defined in a separate class, th
 I also developed an algorithm that picks who is left standing in the "faulty paint ball" mini game, its a 4 player switch that uses overload, depending on how many players are playing the game.
 
 if all but one player are knockout, that player is the winner
+
+
+> 
 `    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3, boolean knockOutP4){
         if(knockOutP1&&knockOutP2&&knockOutP3&&!knockOutP4){
             winGame(player4);
