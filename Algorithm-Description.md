@@ -4,7 +4,7 @@ I developed an algorithm that builds a randomized board, between all available c
 
 > 
 
-`    private void buildPath(SinglyList<SinglyList<Integer>> coordinateList, LinkedList<Box> phase, boolean yellowRoad) {
+`private void buildPath(SinglyList<SinglyList<Integer>> coordinateList, LinkedList<Box> phase, boolean yellowRoad) {
         SinglyNode<SinglyList<Integer>> current = coordinateList.getHead();
         int firstYellow = Dice.roll(3, 6);
         for(int i = 0; i < coordinateList.getLength(); i++){
