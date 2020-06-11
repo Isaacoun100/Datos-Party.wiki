@@ -39,6 +39,14 @@ if all but one player are knockout, that player is the winner
             winGame(player1);
         }
     }`
+
+
+
+***
+
+
+
+
 `    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3){
         if(knockOutP1&&knockOutP2&&!knockOutP3){
             winGame(player3);
@@ -48,6 +56,11 @@ if all but one player are knockout, that player is the winner
             winGame(player1);
         }
     }`
+
+
+
+***
+
 `    private void chooseWinner(boolean knockOutP1, boolean knockOutP2){
         if(knockOutP1&&!knockOutP2){
             winGame(player2);
