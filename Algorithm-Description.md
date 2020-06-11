@@ -34,18 +34,17 @@ if all but one player are knockout, that player is the winner
 
 
 > 
-`    private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3, boolean knockOutP4){
-        if(knockOutP1&&knockOutP2&&knockOutP3&&!knockOutP4){
-            winGame(player4);
-        } else if(knockOutP1&&knockOutP2&&!knockOutP3&&knockOutP4){
-            winGame(player3);
-        } else if(knockOutP1&&!knockOutP2&&knockOutP3&&knockOutP4){
-            winGame(player2);
-        } else if(!knockOutP1&&knockOutP2&&knockOutP3&&knockOutP4){
-            winGame(player1);
-        }
-    }`
-
+`private void chooseWinner(boolean knockOutP1, boolean knockOutP2, boolean knockOutP3, boolean knockOutP4){`
+        `if(knockOutP1&&knockOutP2&&knockOutP3&&!knockOutP4){`
+            `winGame(player4);`
+        `} else if(knockOutP1&&knockOutP2&&!knockOutP3&&knockOutP4){`
+            `winGame(player3);`
+        `} else if(knockOutP1&&!knockOutP2&&knockOutP3&&knockOutP4){`
+            `winGame(player2);`
+        `} else if(!knockOutP1&&knockOutP2&&knockOutP3&&knockOutP4){`
+            `winGame(player1);`
+        `}`
+    `}`
 
 
 ***
