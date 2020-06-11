@@ -4,24 +4,24 @@ I developed an algorithm that builds a randomized board, between all available c
 
 > 
 
-private void buildPath(SinglyList<SinglyList<Integer>> coordinateList, LinkedList<Box> phase, boolean yellowRoad) {
-        SinglyNode<SinglyList<Integer>> current = coordinateList.getHead();
-        int firstYellow = Dice.roll(3, 6);
-        for(int i = 0; i < coordinateList.getLength(); i++){
+`private void buildPath(SinglyList<SinglyList<Integer>> coordinateList, LinkedList<Box> phase, boolean yellowRoad) {`
+        `SinglyNode<SinglyList<Integer>> current = coordinateList.getHead();`
+        `int firstYellow = Dice.roll(3, 6);`
+        `for(int i = 0; i < coordinateList.getLength(); i++){`
 
-            int xPos = current.getData().getHead().getData();
-            int yPos = current.getData().getHead().getNext().getData();
+            `int xPos = current.getData().getHead().getData();`
+            `int yPos = current.getData().getHead().getNext().getData();`
 
-            if(i == firstYellow | yellowRoad){
-                phase.add((new YellowBox(xPos, yPos, 80, 80)));
-                firstYellow += 5;
-            }
-            else {
-                pickBox(xPos, yPos, phase);
-            }
-            current = (SinglyNode<SinglyList<Integer>>) current.getNext();
-        }
-    }
+            `if(i == firstYellow | yellowRoad){`
+                `phase.add((new YellowBox(xPos, yPos, 80, 80)));`
+                `firstYellow += 5;`
+            `}`
+            `else {`
+                `pickBox(xPos, yPos, phase);`
+            `}`
+            `current = (SinglyNode<SinglyList<Integer>>) current.getNext();`
+        `}`
+    `}`
 
 ***
 
