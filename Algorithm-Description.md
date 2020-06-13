@@ -1,4 +1,4 @@
-## @JoeA42
+## Board Randomizer
 
 An algorithm that builds a randomized board, using all available box colors was developed and implemented while creating the board. Originally, the colors of the boxes were truly random, but then we decided that yellow boxes will appear less than others, as described in the project's instruction,
 
@@ -11,9 +11,11 @@ It takes a list of fixed coordinates defined in a separate class. This is made t
 
 ***
 
-I also developed an algorithm that picks who is left standing in the "faulty paint ball" mini game. It's a 4 player switch that uses overload, depending on how many players are playing the game.
+## Faulty paintball algorithm
 
-if all but one player are knockout, that player is the winner
+Another important algorithm picks who is left standing in the "faulty paint ball" mini game. It's a 4 player switch that uses overload, depending on how many players are playing the game.
+
+if all players are knocked out except one, that player is the winner
 
 
 > 
