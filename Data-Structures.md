@@ -7,18 +7,18 @@ Abstract parent class that is extended from every list. Its only function is to 
 Abstract parent class with methods that are extended to all the other data structures, except the Stack.
 Most methods declared on it are abstract and it serves mostly as a template for other data structures to extend its methods.
 Bellow you can see a detailed explanation of each one:
-clear()
+* clear()
 Deletes all data and nodes of the structure
-getHead()
+* getHead()
 Returns the item at the beginning of the list
-getLast()
+* getLast()
 Returns the last item of the list
-get(index)
+* get(index)
 Returns a node on the list corresponding to the integer that is provided, serving as an index
-add(data) / add(data, index)
+* add(data) / add(data, index)
 Adds an item to the list, in the last position if no index is specified
 If an index is specified it will add it to the corresponding index, and move all other nodes that follow after it.
-remove(index)
+* remove(index)
 Removes an item from the list on the specific node indicated by the index 
 in its parameter
  
@@ -26,7 +26,7 @@ in its parameter
 Linear data structure, perhaps the one we used the most in the development of the game.It’ll store a variable number of items, with each node having a reference to the next one
  
 ## DoublyList
-	Linear data structure that can return either a previous or next reference. However, if the end is reached it will return null, the same as if you are in the first node and attempt to return the previous one.
+Linear data structure that can return either a previous or next reference. However, if the end is reached it will return null, the same as if you are in the first node and attempt to return the previous one.
  
 ## CircularList
 A linear data structure that can be traversed in a single direction, and will return to the first item on the list if the pointer reaches the end, instead of pointing null.
