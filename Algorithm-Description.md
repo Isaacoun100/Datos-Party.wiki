@@ -11,6 +11,10 @@ It takes a list of fixed coordinates defined in a separate class. This is made t
 
 ***
 
+## Game run method
+
+***
+
 ## Faulty paintball algorithm
 
 Another important algorithm picks who is left standing in the "faulty paint ball" mini game. It's a 4 player switch that uses overload, depending on how many players are playing the game.
